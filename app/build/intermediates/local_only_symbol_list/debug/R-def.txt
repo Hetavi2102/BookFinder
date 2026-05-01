@@ -1,0 +1,28 @@
+R_DEF: Internal format may change without notice
+local
+color background
+color black
+color card_background
+color primary
+color primaryVariant
+color secondary
+color white
+id btnSearch
+id etSearch
+id ivCover
+id rvBooks
+id tilSearch
+id tvAppTitle
+id tvAuthor
+id tvQuery
+id tvTitle
+layout activity_main
+layout activity_search_results
+layout item_book
+string app_name
+string author_label
+string empty_search_message
+string search_button
+string search_hint
+string search_results_title
+style Theme.BookFinder

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Book Finder</string>
+    <string name="search_hint">Enter book name</string>
+    <string name="search_button">Search</string>
+    <string name="empty_search_message">Please enter a book name.</string>
+    <string name="search_results_title">Results for: %s</string>
+    <string name="author_label">Author: %s</string>
+</resources>

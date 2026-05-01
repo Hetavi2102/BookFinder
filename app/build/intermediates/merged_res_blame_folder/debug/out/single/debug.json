@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.bookfinder.app-merged_res-4:/layout_activity_search_results.xml.flat",
+        "source": "com.example.bookfinder.app-main-6:/layout/activity_search_results.xml"
+    },
+    {
+        "merged": "com.example.bookfinder.app-merged_res-4:/layout_item_book.xml.flat",
+        "source": "com.example.bookfinder.app-main-6:/layout/item_book.xml"
+    },
+    {
+        "merged": "com.example.bookfinder.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.example.bookfinder.app-main-6:/layout/activity_main.xml"
+    }
+]
